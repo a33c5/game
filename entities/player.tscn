@@ -111,7 +111,7 @@ animations = [{
 "speed": 8.0
 }]
 
-[node name="Player" type="CharacterBody2D" unique_id=592415449]
+[node name="Player" type="CharacterBody2D" unique_id=592415449 groups=["Player"]]
 script = ExtResource("1_merdl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=315924274]
@@ -125,10 +125,3 @@ position = Vector2(0, 2)
 sprite_frames = SubResource("SpriteFrames_1iice")
 animation = &"Jump"
 autoplay = "Idle"
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=65658420]
-limit_left = 0
-limit_top = 0
-limit_right = 550
-limit_bottom = 200
-position_smoothing_enabled = true

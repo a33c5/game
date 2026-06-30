@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3duh0cnn70em"
-path="res://.godot/imported/4 - Background_clouds.png-5984ade7a1411268b0d554ed91136d62.ctex"
+path="res://.godot/imported/3 - Background_clouds.png-580474f98c7865b12757eca3063dc2a3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Seasonal Tilesets/3 - Tropics/Background parts/4 - Background_clouds.png"
-dest_files=["res://.godot/imported/4 - Background_clouds.png-5984ade7a1411268b0d554ed91136d62.ctex"]
+source_file="res://Sprites/Seasonal Tilesets/3 - Tropics/Background parts/3 - Background_clouds.png"
+dest_files=["res://.godot/imported/3 - Background_clouds.png-580474f98c7865b12757eca3063dc2a3.ctex"]
 
 [params]
 

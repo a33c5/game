@@ -1,0 +1,95 @@
+[gd_scene format=4 uid="uid://byyl5t7l5cxmm"]
+
+[ext_resource type="PackedScene" uid="uid://tsvnbubb6bg4" path="res://entities/player.tscn" id="1_m5l8j"]
+[ext_resource type="TileSet" uid="uid://bxgmdawg7o4aj" path="res://Scenes/tiles/new_tile_set.tres" id="2_g6iip"]
+[ext_resource type="TileSet" uid="uid://cqt7jo2nt4fqp" path="res://Scenes/tiles/decoration.tres" id="3_g6iip"]
+[ext_resource type="Texture2D" uid="uid://c5r3a5jtrl4ys" path="res://Sprites/Seasonal Tilesets/3 - Tropics/Background parts/5 - Sky_color.png" id="4_ry2hp"]
+[ext_resource type="Texture2D" uid="uid://k8to731hcym3" path="res://Sprites/Seasonal Tilesets/3 - Tropics/Background parts/4 - Floating_clouds.png" id="5_1vl6d"]
+[ext_resource type="Texture2D" uid="uid://b3duh0cnn70em" path="res://Sprites/Seasonal Tilesets/3 - Tropics/Background parts/3 - Background_clouds.png" id="6_h7adj"]
+[ext_resource type="Texture2D" uid="uid://hqoo4nokjtxf" path="res://Sprites/Seasonal Tilesets/3 - Tropics/Background parts/1 - Waters_version_1.png" id="7_m5l8j"]
+[ext_resource type="Texture2D" uid="uid://ct6818d2qty3h" path="res://Sprites/Seasonal Tilesets/3 - Tropics/Background parts/2 - Waters_version_2.png" id="8_tuwed"]
+[ext_resource type="PackedScene" uid="uid://bf72x7xnrbxik" path="res://entities/camera.tscn" id="9_m5l8j"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1iice"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_m5l8j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tuwed")
+}],
+"loop": 1,
+"name": &"Water",
+"speed": 5.0
+}]
+
+[node name="Tropic" type="Node2D" unique_id=932229572]
+
+[node name="Player" parent="." unique_id=592415449 instance=ExtResource("1_m5l8j")]
+
+[node name="Camera2D" parent="." unique_id=99617136 instance=ExtResource("9_m5l8j")]
+
+[node name="Terrain" type="TileMapLayer" parent="." unique_id=1221042605]
+tile_map_data = PackedByteArray("AAD//wsAAgABAAMAAAAAAAsAAgACAAMAAAABAAsAAgACAAMAAAACAAsAAgACAAMAAAADAAsAAgACAAMAAAAEAAsAAgACAAMAAAAFAAsAAgACAAMAAAAGAAsAAgACAAMAAAAHAAsAAgACAAMAAAAIAAsAAgACAAMAAAAJAAsAAgACAAMAAAAKAAsAAgAHAAMAAAAOAAsAAgABAAMAAAAPAAsAAgACAAMAAAAQAAsAAgACAAMAAAARAAsAAgACAAMAAAASAAsAAgACAAMAAAATAAsAAgACAAMAAAAUAAsAAgACAAMAAAAVAAsAAgACAAMAAAAWAAsAAgACAAMAAAAXAAsAAgACAAMAAAAYAAsAAgACAAMAAAAZAAsAAgACAAMAAAAaAAsAAgACAAMAAAAbAAsAAgACAAMAAAAcAAsAAgACAAMAAAAdAAsAAgACAAMAAAAeAAsAAgAHAAMAAAD//w0AAgADAAYAAAAAAA0AAgAEAAYAAAABAA0AAgAEAAYAAAACAA0AAgAEAAYAAAADAA0AAgAEAAYAAAAEAA0AAgAEAAYAAAAFAA0AAgAEAAYAAAAGAA0AAgAEAAYAAAAHAA0AAgAEAAYAAAAIAA0AAgAEAAYAAAAJAA0AAgAEAAYAAAAKAA0AAgAFAAUAAAAOAA0AAgADAAUAAAAPAA0AAgAEAAYAAAAQAA0AAgAEAAYAAAARAA0AAgAEAAYAAAASAA0AAgAEAAYAAAATAA0AAgAEAAYAAAAUAA0AAgAEAAYAAAAVAA0AAgAEAAYAAAAWAA0AAgAEAAYAAAAXAA0AAgAEAAYAAAAYAA0AAgAEAAYAAAAZAA0AAgAEAAYAAAAaAA0AAgAEAAYAAAAbAA0AAgAEAAYAAAAcAA0AAgAEAAYAAAAdAA0AAgAEAAYAAAAeAA0AAgAFAAUAAAAMAAoAAgAPAAMAAAD//wwAAgADAAUAAAAAAAwAAgADAAQAAAABAAwAAgADAAQAAAACAAwAAgADAAQAAAADAAwAAgADAAQAAAAEAAwAAgADAAQAAAAFAAwAAgADAAQAAAAGAAwAAgADAAQAAAAHAAwAAgADAAQAAAAIAAwAAgADAAQAAAAJAAwAAgADAAQAAAAKAAwAAgAFAAUAAAAOAAwAAgADAAUAAAAPAAwAAgADAAQAAAAQAAwAAgADAAQAAAARAAwAAgADAAQAAAASAAwAAgADAAQAAAATAAwAAgADAAQAAAAUAAwAAgADAAQAAAAVAAwAAgADAAQAAAAWAAwAAgADAAQAAAAXAAwAAgADAAQAAAAYAAwAAgADAAQAAAAZAAwAAgADAAQAAAAaAAwAAgADAAQAAAAbAAwAAgADAAQAAAAcAAwAAgADAAQAAAAdAAwAAgADAAQAAAAeAAwAAgAFAAUAAAAOAAgAAgAJAAMAAAAPAAgAAgAKAAMAAAAQAAgAAgAMAAMAAAARAAgAAgANAAMAAAAKAAYAAgAJAAMAAAALAAYAAgAKAAMAAAAMAAYAAgAMAAMAAAANAAYAAgANAAMAAAAOAAQAAgAJAAMAAAAPAAQAAgAKAAMAAAAQAAQAAgAMAAMAAAARAAQAAgANAAMAAAAKAAIAAgAJAAMAAAALAAIAAgAKAAMAAAAMAAIAAgAMAAMAAAANAAIAAgANAAMAAAAOAAAAAgAJAAMAAAAPAAAAAgAKAAMAAAAQAAAAAgAMAAMAAAARAAAAAgANAAMAAAASAP7/AgAJAAMAAAATAP7/AgAKAAMAAAAUAP7/AgAMAAMAAAAVAP7/AgANAAMAAAA=")
+tile_set = ExtResource("2_g6iip")
+
+[node name="Decoration" type="TileMapLayer" parent="." unique_id=919771305]
+z_index = 2
+tile_map_data = PackedByteArray("AAAGAAkAAgABAAEAAAAAAAkAAgABAAEAAAAZAAoAAQAAAAAAAAALAAwAAgAMAAYAAAALAA0AAgAMAAYAAAAMAAwAAgAMAAYAAAAMAA0AAgAMAAYAAAANAAwAAgAMAAYAAAANAA0AAgAMAAYAAAALAAsAAgAMAAUAAAAMAAsAAgAMAAUAAAANAAsAAgAMAAUAAAD//wwAAgAMAAYAAAAAAAwAAgAMAAYAAAAAAA0AAgAMAAYAAAABAA0AAgAMAAYAAAACAA0AAgAMAAYAAAD//w0AAgAMAAYAAAABAAwAAgAMAAYAAAACAAwAAgAMAAYAAAADAAwAAgAMAAYAAAAEAAwAAgAMAAYAAAAFAAwAAgAMAAYAAAAGAAwAAgAMAAYAAAAHAAwAAgAMAAYAAAAIAAwAAgAMAAYAAAAJAAwAAgAMAAYAAAAHAA0AAgAMAAYAAAAGAA0AAgAMAAYAAAAFAA0AAgAMAAYAAAAEAA0AAgAMAAYAAAAIAA0AAgAMAAYAAAAJAA0AAgAMAAYAAAAKAA0AAgAMAAYAAAAKAAwAAgAMAAYAAAADAA0AAgAMAAYAAAAOAAwAAgAMAAYAAAAPAAwAAgAMAAYAAAAQAAwAAgAMAAYAAAAPAA0AAgAMAAYAAAAOAA0AAgAMAAYAAAAQAA0AAgAMAAYAAAARAA0AAgAMAAYAAAASAA0AAgAMAAYAAAATAA0AAgAMAAYAAAAUAA0AAgAMAAYAAAAVAA0AAgAMAAYAAAAWAA0AAgAMAAYAAAAXAA0AAgAMAAYAAAAYAA0AAgAMAAYAAAAZAA0AAgAMAAYAAAAaAA0AAgAMAAYAAAAbAA0AAgAMAAYAAAAcAA0AAgAMAAYAAAAdAA0AAgAMAAYAAAAeAA0AAgAMAAYAAAAeAAwAAgAMAAYAAAAdAAwAAgAMAAYAAAAcAAwAAgAMAAYAAAAbAAwAAgAMAAYAAAAaAAwAAgAMAAYAAAAZAAwAAgAMAAYAAAAYAAwAAgAMAAYAAAAXAAwAAgAMAAYAAAAWAAwAAgAMAAYAAAAVAAwAAgAMAAYAAAAUAAwAAgAMAAYAAAATAAwAAgAMAAYAAAASAAwAAgAMAAYAAAARAAwAAgAMAAYAAAAfAAwAAgAMAAYAAAAgAAwAAgAMAAYAAAAhAAwAAgAMAAYAAAAiAAwAAgAMAAYAAAAjAAwAAgAMAAYAAAAfAA0AAgAMAAYAAAAgAA0AAgAMAAYAAAAhAA0AAgAMAAYAAAAiAA0AAgAMAAYAAAAjAA0AAgAMAAYAAAAkAA0AAgAMAAYAAAAkAAwAAgAMAAYAAAAeAAsAAgAMAAUAAAAdAAsAAgAMAAUAAAAcAAsAAgAMAAUAAAAbAAsAAgAMAAUAAAAaAAsAAgAMAAUAAAAZAAsAAgAMAAUAAAAYAAsAAgAMAAUAAAAXAAsAAgAMAAUAAAAWAAsAAgAMAAUAAAAVAAsAAgAMAAUAAAAUAAsAAgAMAAUAAAATAAsAAgAMAAUAAAASAAsAAgAMAAUAAAARAAsAAgAMAAUAAAAQAAsAAgAMAAUAAAAPAAsAAgAMAAUAAAAOAAsAAgAMAAUAAAAKAAsAAgAMAAUAAAAJAAsAAgAMAAUAAAAIAAsAAgAMAAUAAAAHAAsAAgAMAAUAAAAGAAsAAgAMAAUAAAAFAAsAAgAMAAUAAAAEAAsAAgAMAAUAAAADAAsAAgAMAAUAAAACAAsAAgAMAAUAAAABAAsAAgAMAAUAAAAAAAsAAgAMAAUAAAD//wsAAgAMAAUAAAAfAAsAAgAMAAUAAAAgAAsAAgAMAAUAAAAhAAsAAgAMAAUAAAAiAAsAAgAMAAUAAAAjAAsAAgAMAAUAAAAkAAsAAgAMAAUAAAAlAAsAAgAMAAUAAAAmAAsAAgAMAAUAAAAnAAsAAgAMAAUAAAAlAAwAAgAMAAYAAAAmAAwAAgAMAAYAAAAnAAwAAgAMAAYAAAAnAA0AAgAMAAYAAAAmAA0AAgAMAAYAAAAlAA0AAgAMAAYAAAA=")
+tile_set = ExtResource("3_g6iip")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=626612948]
+
+[node name="5 sky" type="ParallaxLayer" parent="ParallaxBackground" unique_id=284912286]
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/5 sky" unique_id=1255825709]
+texture_repeat = 2
+position = Vector2(-13, -16)
+texture = ExtResource("4_ry2hp")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="4 cload" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1538679931]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/4 cload" unique_id=1451671004]
+texture_repeat = 2
+position = Vector2(-13, -16)
+texture = ExtResource("5_1vl6d")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="3 background cloud" type="ParallaxLayer" parent="ParallaxBackground" unique_id=2097913352]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/3 background cloud" unique_id=1593434037]
+texture_repeat = 2
+position = Vector2(-13, -16)
+texture = ExtResource("6_h7adj")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="2 water" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1209553289]
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(288, 0)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/2 water" unique_id=24408456]
+texture_repeat = 2
+sprite_frames = SubResource("SpriteFrames_1iice")
+animation = &"Water"
+centered = false
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="ParallaxBackground/2 water" unique_id=1880308185]
+texture_repeat = 2
+position = Vector2(573, 0)
+sprite_frames = SubResource("SpriteFrames_1iice")
+animation = &"Water"
+centered = false
