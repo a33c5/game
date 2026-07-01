@@ -15,7 +15,12 @@ func _physics_process(delta: float) -> void:
 
 	var direction := Input.get_axis("left", "right")
 	if direction:
-		velocity.x = direction * SPEED
+		if Input.is_action_pressed("run"):
+			velocity.x = direction * SPEED * 1.5
+			sprite.speed_scale = 2.0
+		else:
+			velocity.x = direction * SPEED
+			sprite.speed_scale = 1.0
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 	if is_on_floor():

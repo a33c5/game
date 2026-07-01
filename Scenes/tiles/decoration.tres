@@ -34,8 +34,7 @@ texture = ExtResource("1_bo6k4")
 1:1/0 = 0
 5:1/size_in_atlas = Vector2i(3, 3)
 5:1/0 = 0
-9:1/size_in_atlas = Vector2i(3, 3)
-9:1/0 = 0
+5:1/0/z_index = 4
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wowpa"]
 texture = ExtResource("2_u5vjs")
